@@ -1,0 +1,16 @@
+version: 1.6.5
+files:
+  - url: Hach-toan-ban-cat-Setup.exe
+    sha512: +d0lklDgkA6XyLJ4h9/ojvIvEcJmFNvCnKotrmQ2vwkgeA+ueXlrR80gL9rg3PEJ50aoBiQQWLEbpqCkHwyqAA==
+    size: 68240501
+path: Hach-toan-ban-cat-Setup.exe
+sha512: +d0lklDgkA6XyLJ4h9/ojvIvEcJmFNvCnKotrmQ2vwkgeA+ueXlrR80gL9rg3PEJ50aoBiQQWLEbpqCkHwyqAA==
+releaseNotes: |-
+  - Dời vị trí size trong KHSX bằng nút ◀ ▶
+  - Ẩn/hiện dòng KHSX (biểu tượng con mắt), file Excel chỉ gồm các dòng đang hiện
+  - Nút Báo cáo / Phiếu cắt ở Trang chủ và Hồ sơ: chọn nguyên liệu rồi chỉ tải file
+  - Có bản Portable; các bản tải về là tệp .zip
+  - Nút Góp ý: gửi lỗi hoặc đề xuất cho nhà phát triển ngay trong ứng dụng
+  - Đơn vị vải Mét / Yard: chọn riêng cho từng nguyên liệu, có nút Quy đổi số đã nhập
+  - Nút Hoàn tác / Làm lại cạnh nút Lưu (Ctrl+Z, Ctrl+Y)
+releaseDate: '2026-12-12T03:21:13.343Z'
